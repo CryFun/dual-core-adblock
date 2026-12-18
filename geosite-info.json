@@ -1,0 +1,7 @@
+{
+  "category": "ADBLOCK",
+  "domain_rules": 808496,
+  "bytes": 24919828,
+  "sha256": "758c7dfb9a2f24afc695043f389dd5c9fcc2f467d9298875d0e8d88243a6656e",
+  "warning": "geosite.dat is adblock-only; use adblock.dat with ext:adblock.dat:adblock to preserve built-in geosite categories"
+}
